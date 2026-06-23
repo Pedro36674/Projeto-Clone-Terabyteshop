@@ -1,0 +1,12 @@
+{
+  "name": "terabyteshop",
+  "version": "1.0.0",
+  "description": "TerabyteShop - A loja preferida dos gamers",
+  "main": "index.html",
+  "scripts": {
+    "dev": "echo 'Abra index.html no navegador'"
+  },
+  "keywords": ["terabyte", "shop", "gaming"],
+  "author": "",
+  "license": "MIT"
+}
